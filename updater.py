@@ -66,7 +66,7 @@ CHANNELS_XML = [
 
 # film-first priority so movie channels resolve first each run
 PRIORITY_SUBSTR = ("tring.", "kino.", "premiere.", "star.movies", "star.", "eurofilm", "film.", "novelas", "kanald")
-MAX_NEW_PER_RUN = 300
+MAX_NEW_PER_RUN = 120
 
 STARGATE = "https://stargate.ipko.tv/api/titan.tv.WebEpg/GetWebEpgData"
 AL1 = "https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz"
@@ -227,6 +227,82 @@ def enrich_fallback(al, desc, year, key, gloss_cache):
                 pass
     return None
 
+def _norm(s):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode()
+    s = s.lower()
+    s = re.sub(r"[^a-z0-9 ]", " ", s)
+    return " ".join(s.split())
+
+
+def _sim(a, b):
+    import difflib
+    return difflib.SequenceMatcher(None, _norm(a), _norm(b)).ratio()
+
+
+def resolve_tmdb(al, desc, year, key):
+    """Conservative second pass for XMLTV-only titles (cast + year + title check)."""
+    y = str(year or "")[:4]
+    en = translate(al) or al
+    cands = {}
+    for path in ("search/movie", "search/tv"):
+        params = {"query": en}
+        if y.isdigit():
+            params["year" if path == "search/movie" else "first_air_date_year"] = y
+        try:
+            for r in tmdb(f"/{path}?" + urllib.parse.urlencode(params), key).get("results", []):
+                cands[(r.get("media_type", "movie"), r["id"])] = r
+        except Exception:
+            pass
+    ns = cast_names(desc)
+    for nm in ns[:2]:
+        try:
+            pr = tmdb(f"/search/person?query={urllib.parse.quote(nm)}", key).get("results", [])
+        except Exception:
+            continue
+        pid = next((p["id"] for p in pr if _norm(p.get("name", "")) == _norm(nm)), None)
+        if pid is None:
+            continue
+        for kind, ykey in (("movie", "primary_release_year"), ("tv", "first_air_date_year")):
+            params = {"with_cast": pid}
+            if y.isdigit():
+                params[ykey] = y
+            try:
+                for r in tmdb(f"/discover/{kind}?" + urllib.parse.urlencode(params), key).get("results", []):
+                    cands[(kind, r["id"])] = r
+            except Exception:
+                pass
+    best = None
+    for (kind, mid), r in cands.items():
+        t = r.get("title") or r.get("name") or ""
+        ot = r.get("original_title") or r.get("original_name") or ""
+        rd = (r.get("release_date") or r.get("first_air_date") or "")[:4]
+        ts = max(_sim(en, t), _sim(en, ot), _sim(al, t))
+        ym = 1 if (y.isdigit() and rd.isdigit() and abs(int(rd) - int(y)) <= 1) else 0
+        cast, director = [], []
+        try:
+            cr = tmdb(f"/{kind}/{mid}/credits", key)
+            cast = [c.get("name", "") for c in (cr.get("cast") or [])[:12]]
+            director = [c.get("name", "") for c in (cr.get("crew") or []) if c.get("job") == "Director"]
+        except Exception:
+            pass
+        co = 0
+        for nm in ns:
+            if _norm(nm) in [_norm(c) for c in cast] or _norm(nm) in [_norm(c) for c in director]:
+                co += 1
+        score = ts + 0.5 * ym + 0.6 * min(co, 2)
+        if best is None or score > best[0]:
+            best = (score, ts, ym, co, t or ot)
+    if not best:
+        return None
+    _, ts, ym, co, t = best
+    if not t:
+        return None
+    if (co >= 1 and ym and ts >= 0.75) or (ts >= 0.94 and ym) or (ts >= 0.985):
+        return t
+    return None
+
+
 def fetch_stargate():
     now = int(time.time())
     seen = {}
@@ -267,7 +343,7 @@ def fetch_xmltv():
         y = (pg.findtext("date") or "").strip()[:4]
         t = " ".join(t.split())
         if t and t not in out:
-            out[t] = (" ".join(d.split()), int(y) if y.isdigit() else "")
+            out[t] = (" ".join(d.split()), int(y) if y.isdigit() else "", pg.get("channel"))
     return out
 
 def main():
@@ -290,25 +366,43 @@ def main():
             time.sleep(0.2)
     else:
         print("stargate blocked/empty -> XMLTV fallback path")
-    if not sg:
+    try:
         xml = fetch_xmltv()
-        print(f"xmltv programmes (48h, {len(CHANNELS_XML)}ch): {len(xml)}")
-        missing = {a: v for a, v in xml.items() if a not in have and a not in new_pairs}
-        print(f"missing titles to resolve: {len(missing)}")
-        # film-first priority
-        def prio(k):
-            kl = k.lower()
-            return 0 if any(s in kl for s in PRIORITY_SUBSTR) else 1
-        # sort: film channels first, then alphabetical; cap per run
-        items = sorted(missing.items(), key=lambda kv: (prio(kv[0]), kv[0]))[:MAX_NEW_PER_RUN]
-        print(f"processing capped {len(items)}/{len(missing)} this run")
-        gloss_cache = {}
-        for al, (desc, y) in items:
-            r = enrich_fallback(al, desc, y, key, gloss_cache)
-            if r:
-                print(f"ADD {al} -> {r['en']} ({r['year']})")
-                new_pairs[al] = r
-            time.sleep(0.2)
+    except Exception as e:
+        print(f"WARN xmltv unavailable: {e}")
+        xml = {}
+    print(f"xmltv programmes (48h, {len(CHANNELS_XML)}ch): {len(xml)}")
+    SKIP = {"film aksion", "film komedi", "film drame", "film thriller", "film autor", "film hits", "film familjar"}
+    missing = {a: v for a, v in xml.items() if a not in have and a not in new_pairs
+               and len(a) > 2 and any(c.isalpha() for c in a)
+               and a.strip().lower() not in SKIP and (v[0] or v[1])}
+    print(f"missing titles to resolve: {len(missing)}")
+    # film-first priority
+    def prio(k):
+        kl = k.lower()
+        if xml.get(k, ("", "", ""))[2] in DIGITALB_XML:
+            return 0
+        return 1 if any(s in kl for s in PRIORITY_SUBSTR) else 2
+    # sort: film channels first, then alphabetical; cap per run
+    items = sorted(missing.items(), key=lambda kv: (prio(kv[0]), kv[0]))[:MAX_NEW_PER_RUN]
+    print(f"processing capped {len(items)}/{len(missing)} this run")
+    gloss_cache = {}
+    for al, (desc, y, ch) in items:
+        r = enrich_fallback(al, desc, y, key, gloss_cache)
+        if not r and ch in DIGITALB_XML:
+            t = resolve_tmdb(al, desc, y, key)
+            if t:
+                r = {"al": al, "en": t, "year": y, "imdb": ""}
+                try:
+                    res = tmdb(f"/search/movie?query={urllib.parse.quote(t)}&year={y}", key).get("results", [])
+                    if res and res[0].get("vote_average"):
+                        r["imdb"] = f"{round(float(res[0]['vote_average']), 1)}/10"
+                except Exception:
+                    pass
+        if r:
+            print(f"ADD {al} -> {r['en']} ({r['year']})")
+            new_pairs[al] = r
+        time.sleep(0.2)
     idx = {p["al"]: i for i, p in enumerate(live)}
     added = updated = 0
     for al, c in new_pairs.items():
