@@ -2,15 +2,22 @@ name: Daily ipko guide update
 
 on:
   schedule:
-    - cron: '0 4 * * *'
+    # Every 6 hours (off-peak minutes). GitHub may delay scheduled runs,
+    # so four daily attempts guarantee at least one update per day.
+    - cron: '23 1,7,13,19 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: ipko-guide-update
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -25,5 +32,10 @@ jobs:
           git config user.name "ipko-bot"
           git config user.email "ipko-bot@users.noreply.github.com"
           git add ipko_en.json
-          git diff --cached --quiet || git commit -m "Daily update: $(date -u +%F)"
+          if git diff --cached --quiet; then
+            echo "No changes this run"
+            exit 0
+          fi
+          git commit -m "Daily update: $(date -u +%F)"
+          git pull --rebase origin main
           git push
