@@ -2127,7 +2127,7 @@
   {
    "al": "Norbit",
    "en": "Norbit",
-   "year": "2007",
+   "year": 2007,
    "imdb": "4.2/10"
   },
   {
@@ -2943,7 +2943,7 @@
   {
    "al": "Sërish maturante",
    "en": "Senior Year",
-   "year": "2022",
+   "year": 2022,
    "imdb": "5.6/10"
   },
   {
@@ -5138,7 +5138,7 @@
   },
   {
    "al": "Mos merr frymë",
-   "en": "Don't Breathe",
+   "en": "Don’t Breathe",
    "year": 2016,
    "imdb": "7/10"
   },
@@ -6761,6 +6761,756 @@
    "en": "Scream 7",
    "year": 2026,
    "imdb": "6.2/10"
+  },
+  {
+   "al": "Kapiten Amerika: Botë e re guximtare",
+   "en": "Captain America: Brave New World",
+   "year": 2025,
+   "imdb": "5.9/10"
+  },
+  {
+   "al": "Urdhri",
+   "en": "The Order",
+   "year": 2024,
+   "imdb": "7.7/10"
+  },
+  {
+   "al": "Luftë për familjen",
+   "en": "Let Him Go",
+   "year": 2020,
+   "imdb": "6.8/10"
+  },
+  {
+   "al": "Xhek Rajan: Lufta e Padukshme",
+   "en": "Jack Ryan: Ghost War",
+   "year": 2026,
+   "imdb": "6.9/10"
+  },
+  {
+   "al": "I kapur duke vjedhur",
+   "en": "Caught Stealing",
+   "year": 2025,
+   "imdb": "6.8/10"
+  },
+  {
+   "al": "Luteri: Dielli i perënduar",
+   "en": "Luther: The Fallen Sun",
+   "year": 2023,
+   "imdb": "6.6/10"
+  },
+  {
+   "al": "Ideja e të qenit me ty",
+   "en": "The Idea of You",
+   "year": 2024,
+   "imdb": "7.2/10"
+  },
+  {
+   "al": "Foleja",
+   "en": "The Nest",
+   "year": 2020,
+   "imdb": "6.1/10"
+  },
+  {
+   "al": "Marseli, molusku me këpucë",
+   "en": "Marcel the Shell with Shoes On",
+   "year": 2021,
+   "imdb": "7.6/10"
+  },
+  {
+   "al": "Mbaron me ne",
+   "en": "It Ends with Us",
+   "year": 2024,
+   "imdb": "6.9/10"
+  },
+  {
+   "al": "Lufta e Rozëve",
+   "en": "The Roses",
+   "year": 2025,
+   "imdb": "6.6/10"
+  },
+  {
+   "al": "E bija e Mbretit të Kënetës",
+   "en": "The Marsh King’s Daughter",
+   "year": 2023,
+   "imdb": "6.4/10"
+  },
+  {
+   "al": "Në strofullën e hajdutëve: Pantera",
+   "en": "Den of Thieves 2: Pantera",
+   "year": 2025,
+   "imdb": "6.6/10"
+  },
+  {
+   "al": "Grabitësit magjikë 3: Më sheh, s’më sheh",
+   "en": "Now You See Me: Now You Don’t",
+   "year": 2025,
+   "imdb": "6.4/10"
+  },
+  {
+   "al": "Gjueti njerëzish",
+   "en": "The Silencing",
+   "year": 2020,
+   "imdb": "6.5/10"
+  },
+  {
+   "al": "Gara drejt fitores: Audi kundër Lancias",
+   "en": "Race for Glory: Audi vs. Lancia",
+   "year": 2024,
+   "imdb": "6.1/10"
+  },
+  {
+   "al": "Transportuesi",
+   "en": "The Transporter",
+   "year": 2002,
+   "imdb": "6.7/10"
+  },
+  {
+   "al": "Lusi",
+   "en": "Lucy",
+   "year": 2014,
+   "imdb": "6.5/10"
+  },
+  {
+   "al": "Deja Vu",
+   "en": "Deja Vu",
+   "year": 2006,
+   "imdb": "6.9/10"
+  },
+  {
+   "al": "Vëllezër me kusht",
+   "en": "The Reunion",
+   "year": 2011,
+   "imdb": "5.0/10"
+  },
+  {
+   "al": "Shqiponja",
+   "en": "The Eagle",
+   "year": 2011,
+   "imdb": "6.2/10"
+  },
+  {
+   "al": "Të vras Billin 1",
+   "en": "Kill Bill 1",
+   "year": "",
+   "imdb": "8.0/10"
+  },
+  {
+   "al": "Lufta e yjeve VI Kthimi i Xhedit",
+   "en": "Star Wars: Episode VI - Return of the Jedi",
+   "year": 1983,
+   "imdb": "7.9/10"
+  },
+  {
+   "al": "Zambaku i Zi",
+   "en": "Black Lotus",
+   "year": 2023,
+   "imdb": "6.4/10"
+  },
+  {
+   "al": "Lukasi",
+   "en": "Lukas",
+   "year": 2018,
+   "imdb": "6.2/10"
+  },
+  {
+   "al": "Mëkati kozmik",
+   "en": "Cosmic Sin",
+   "year": 2021,
+   "imdb": "4.0/10"
+  },
+  {
+   "al": "Ekzekutuesi",
+   "en": "Assassin",
+   "year": 2023,
+   "imdb": "5.1/10"
+  },
+  {
+   "al": "Mjeshtri i ri i kultit të Kung Fusë",
+   "en": "Yi tin to lung gei",
+   "year": 2022,
+   "imdb": "6.7/10"
+  },
+  {
+   "al": "Mumja 3 Varri i Perandorit Dragua",
+   "en": "The Mummy: Tomb of the Dragon Emperor",
+   "year": 2008,
+   "imdb": "5.5/10"
+  },
+  {
+   "al": "11 Shtator",
+   "en": "9/11",
+   "year": 2017,
+   "imdb": "5.1/10"
+  },
+  {
+   "al": "Transportuesi 2",
+   "en": "Transporter 2",
+   "year": 2005,
+   "imdb": "6.3/10"
+  },
+  {
+   "al": "Gjashtë për drejtësi",
+   "en": "6 Underground",
+   "year": 2019,
+   "imdb": "6.3/10"
+  },
+  {
+   "al": "Mirë se vjen në të 40-at",
+   "en": "This Is 40",
+   "year": 2012,
+   "imdb": "5.9/10"
+  },
+  {
+   "al": "Dadoja 2: Të gjithë në Brazil",
+   "en": "Babysitting 2",
+   "year": 2015,
+   "imdb": "6.3/10"
+  },
+  {
+   "al": "Vetëm për paratë",
+   "en": "One for the Money",
+   "year": 2012,
+   "imdb": "5.5/10"
+  },
+  {
+   "al": "Gëzuar Krishtlindjen",
+   "en": "Merry Christmas",
+   "year": 2001,
+   "imdb": "5.6/10"
+  },
+  {
+   "al": "I forti 2: Shënuesi më i mirë",
+   "en": "Goon: Last of the Enforcers",
+   "year": 2017,
+   "imdb": "5.7/10"
+  },
+  {
+   "al": "Avionë, trena dhe automobilë",
+   "en": "Planes, Trains & Automobiles",
+   "year": 1987,
+   "imdb": "7.3/10"
+  },
+  {
+   "al": "Ai është im bir",
+   "en": "That’s My Boy",
+   "year": 2012,
+   "imdb": "5.8/10"
+  },
+  {
+   "al": "Mr. Bean, pjesët më të mira",
+   "en": "Mr. Bean",
+   "year": 1990,
+   "imdb": "8.0/10"
+  },
+  {
+   "al": "Rroftë Italia",
+   "en": "Viva l’Italia",
+   "year": 2012,
+   "imdb": "6.3/10"
+  },
+  {
+   "al": "Madea, dasmë në Bahamas",
+   "en": "Madea’s Destination Wedding",
+   "year": 2025,
+   "imdb": "6.1/10"
+  },
+  {
+   "al": "Krishtlindje 2000",
+   "en": "Vacanze di Natale 2000",
+   "year": 1999,
+   "imdb": "5.3/10"
+  },
+  {
+   "al": "Desperados",
+   "en": "Desperados",
+   "year": 2020,
+   "imdb": "6.0/10"
+  },
+  {
+   "al": "Dasma në jug",
+   "en": "Matrimonio al Sud",
+   "year": 2015,
+   "imdb": "4.9/10"
+  },
+  {
+   "al": "Gëzuar Krishtlindjen, mama!",
+   "en": "Oh. What. Fun.",
+   "year": 2025,
+   "imdb": "5.7/10"
+  },
+  {
+   "al": "Përrallë dimri",
+   "en": "Fräulein - Una fiaba d’inverno",
+   "year": 2016,
+   "imdb": "5.2/10"
+  },
+  {
+   "al": "Pushimet e jetës",
+   "en": "The Leisure Seeker",
+   "year": 2017,
+   "imdb": "7.1/10"
+  },
+  {
+   "al": "Kolete",
+   "en": "Colette",
+   "year": 2018,
+   "imdb": "6.9/10"
+  },
+  {
+   "al": "Mynih",
+   "en": "Munich",
+   "year": 2005,
+   "imdb": "7.1/10"
+  },
+  {
+   "al": "Cold Mountain",
+   "en": "Cold Mountain",
+   "year": 2003,
+   "imdb": "6.9/10"
+  },
+  {
+   "al": "Perënditë me kokë poshtë",
+   "en": "The Gods Must Be Crazy",
+   "year": 1980,
+   "imdb": "7.3/10"
+  },
+  {
+   "al": "Të jesh Xhulia",
+   "en": "Being Julia",
+   "year": 2004,
+   "imdb": "6.4/10"
+  },
+  {
+   "al": "Gruaja në dritare",
+   "en": "The Woman in the Window",
+   "year": 2021,
+   "imdb": "6.0/10"
+  },
+  {
+   "al": "Zogëza",
+   "en": "Lady Bird",
+   "year": 2017,
+   "imdb": "7.2/10"
+  },
+  {
+   "al": "Zonja në beton",
+   "en": "Lady in Cement",
+   "year": 1968,
+   "imdb": "6.1/10"
+  },
+  {
+   "al": "Zgjimi i Nedit",
+   "en": "Waking Ned Devine",
+   "year": 1998,
+   "imdb": "7.1/10"
+  },
+  {
+   "al": "Mandarinat",
+   "en": "Tangerines",
+   "year": 2013,
+   "imdb": "7.7/10"
+  },
+  {
+   "al": "Mustang: Bukuri e eger",
+   "en": "Mustang",
+   "year": 2015,
+   "imdb": "7.7/10"
+  },
+  {
+   "al": "Napoli-Nju Jork",
+   "en": "Napoli-New York",
+   "year": 2024,
+   "imdb": "7.1/10"
+  },
+  {
+   "al": "Luani në dimër",
+   "en": "The Lion in Winter",
+   "year": 1968,
+   "imdb": "7.4/10"
+  },
+  {
+   "al": "Kërkuesit",
+   "en": "The Searchers",
+   "year": 1956,
+   "imdb": "7.7/10"
+  },
+  {
+   "al": "Shkrimtarët e lirisë",
+   "en": "Freedom Writers",
+   "year": 2007,
+   "imdb": "7.9/10"
+  },
+  {
+   "al": "Yjet e Qenit",
+   "en": "The Dog Stars",
+   "year": 2026,
+   "imdb": "7.1/10"
+  },
+  {
+   "al": "Qyteti i Krishtlindjeve",
+   "en": "Tinsel Town",
+   "year": 2025,
+   "imdb": "5.9/10"
+  },
+  {
+   "al": "Ky s’është vend për beqarë",
+   "en": "Non è un paese per single",
+   "year": 2026,
+   "imdb": "6.6/10"
+  },
+  {
+   "al": "Matchbox: Filmi",
+   "en": "Matchbox the Movie",
+   "year": 2026,
+   "imdb": "7.4/10"
+  },
+  {
+   "al": "Badi",
+   "en": "Buddy",
+   "year": 2026,
+   "imdb": "6.7/10"
+  },
+  {
+   "al": "Kur të zgjohet",
+   "en": "After She Wakes",
+   "year": 2019,
+   "imdb": "5.1/10"
+  },
+  {
+   "al": "Pothuaj e përkryer",
+   "en": "Girl Most Likely",
+   "year": 2012,
+   "imdb": "5.6/10"
+  },
+  {
+   "al": "Njësiti i vrasjeve",
+   "en": "The Kill Team",
+   "year": 2019,
+   "imdb": "6.5/10"
+  },
+  {
+   "al": "Lajla dhe Eva",
+   "en": "Lila and Eve",
+   "year": 2015,
+   "imdb": "6.2/10"
+  },
+  {
+   "al": "Harta e yjeve",
+   "en": "Maps to the Stars",
+   "year": 2014,
+   "imdb": "6.2/10"
+  },
+  {
+   "al": "Ne vdesim të rinj",
+   "en": "We Die Young",
+   "year": 2019,
+   "imdb": "6.8/10"
+  },
+  {
+   "al": "Jemi ende këtu",
+   "en": "We Are Still Here",
+   "year": 2015,
+   "imdb": "5.6/10"
+  },
+  {
+   "al": "America",
+   "en": "America",
+   "year": 2009,
+   "imdb": "7.1/10"
+  },
+  {
+   "al": "Njeriu i jashtëzakonshëm Merimangë",
+   "en": "The Amazing Spider-Man",
+   "year": 2012,
+   "imdb": "6.8/10"
+  },
+  {
+   "al": "Organizatoret e dasmave",
+   "en": "Band Baaja Baaraat",
+   "year": 2010,
+   "imdb": "6.7/10"
+  },
+  {
+   "al": "Epoka e heronjëve",
+   "en": "Age of Heroes",
+   "year": 2011,
+   "imdb": "5.4/10"
+  },
+  {
+   "al": "Anestezia",
+   "en": "Anesthesia",
+   "year": 2015,
+   "imdb": "5.7/10"
+  },
+  {
+   "al": "Vdekje në funeral",
+   "en": "Death at a Funeral",
+   "year": 2010,
+   "imdb": "5.9/10"
+  },
+  {
+   "al": "Nën akuzë",
+   "en": "Mercy",
+   "year": 2026,
+   "imdb": "7.0/10"
+  },
+  {
+   "al": "Ava",
+   "en": "Ava",
+   "year": 2020,
+   "imdb": "5.8/10"
+  },
+  {
+   "al": "5 Heronjtë e legjendave",
+   "en": "Rise of the Guardians",
+   "year": 2012,
+   "imdb": "7.4/10"
+  },
+  {
+   "al": "Një keqkuptim fantastik",
+   "en": "Un fantastico via vai",
+   "year": 2013,
+   "imdb": "6.0/10"
+  },
+  {
+   "al": "Mësuesja e keqe",
+   "en": "Bad Teacher",
+   "year": 2011,
+   "imdb": "5.6/10"
+  },
+  {
+   "al": "Çështje kohe",
+   "en": "About Time",
+   "year": 2013,
+   "imdb": "7.9/10"
+  },
+  {
+   "al": "Superarratisja e gjyshit",
+   "en": "Grandpa’s Great Escape",
+   "year": 2018,
+   "imdb": "6.1/10"
+  },
+  {
+   "al": "Bethoven",
+   "en": "Beethoven",
+   "year": 1992,
+   "imdb": "5.8/10"
+  },
+  {
+   "al": "Toy Story 2",
+   "en": "Toy Story 2",
+   "year": 1999,
+   "imdb": "7.6/10"
+  },
+  {
+   "al": "Luftë mes nusesh",
+   "en": "Bride Wars",
+   "year": 2009,
+   "imdb": "6.2/10"
+  },
+  {
+   "al": "Binjakët",
+   "en": "Double Impact",
+   "year": 1991,
+   "imdb": "6.2/10"
+  },
+  {
+   "al": "Pika e kuqe",
+   "en": "Red Dot",
+   "year": 2021,
+   "imdb": "5.9/10"
+  },
+  {
+   "al": "Gënjeshtra",
+   "en": "The Lie",
+   "year": 2018,
+   "imdb": "6.4/10"
+  },
+  {
+   "al": "Vrasjet e Kartolinave",
+   "en": "The Postcard Killings",
+   "year": 2020,
+   "imdb": "6.3/10"
+  },
+  {
+   "al": "Fantazmat",
+   "en": "Phantoms",
+   "year": 1998,
+   "imdb": "5.6/10"
+  },
+  {
+   "al": "Dy fytyrat e Janusit",
+   "en": "The Two Faces of January",
+   "year": 2014,
+   "imdb": "5.8/10"
+  },
+  {
+   "al": "Hakmarrja është e ëmbël",
+   "en": "Sweetwater",
+   "year": 2013,
+   "imdb": "6.1/10"
+  },
+  {
+   "al": "Treni për në Busan 2: Gadishulli",
+   "en": "Busanhaeng 2: Bando",
+   "year": 2020,
+   "imdb": ""
+  },
+  {
+   "al": "Kulti",
+   "en": "The Endless",
+   "year": 2017,
+   "imdb": "6.3/10"
+  },
+  {
+   "al": "Dëshmitarja e rreme",
+   "en": "False Witness",
+   "year": 2019,
+   "imdb": "4.3/10"
+  },
+  {
+   "al": "Parajsë e humbur",
+   "en": "One and Two",
+   "year": 2015,
+   "imdb": "8.0/10"
+  },
+  {
+   "al": "Lazareth",
+   "en": "Lazareth",
+   "year": 2024,
+   "imdb": "6.0/10"
+  },
+  {
+   "al": "Zgjuar",
+   "en": "Awake",
+   "year": 2021,
+   "imdb": "5.8/10"
+  },
+  {
+   "al": "Në terr",
+   "en": "In Darkness",
+   "year": 2018,
+   "imdb": "6.0/10"
+  },
+  {
+   "al": "Kështjella",
+   "en": "The Last Castle",
+   "year": 2001,
+   "imdb": "7.2/10"
+  },
+  {
+   "al": "Pa zë",
+   "en": "Mute",
+   "year": 2018,
+   "imdb": "5.6/10"
+  },
+  {
+   "al": "Të luftosh në heshtje",
+   "en": "Hush",
+   "year": 2016,
+   "imdb": "6.7/10"
+  },
+  {
+   "al": "Shantazh ndërkombëtar",
+   "en": "Oliver’s Deal",
+   "year": 2015,
+   "imdb": "6.2/10"
+  },
+  {
+   "al": "Dashuri dhe drejtësi",
+   "en": "Freeheld",
+   "year": 2015,
+   "imdb": "7.2/10"
+  },
+  {
+   "al": "Gjurmët",
+   "en": "Tracks",
+   "year": 2013,
+   "imdb": "5.6/10"
+  },
+  {
+   "al": "E vërteta e fshehur",
+   "en": "On Becoming a Guinea Fowl",
+   "year": 2024,
+   "imdb": "7.4/10"
+  },
+  {
+   "al": "Kthimi i Benit",
+   "en": "Ben Is Back",
+   "year": 2018,
+   "imdb": "6.6/10"
+  },
+  {
+   "al": "Ai nuk ishte burrë i vërtetë",
+   "en": "He Wasn’t Man Enough",
+   "year": 2025,
+   "imdb": "7.7/10"
+  },
+  {
+   "al": "Dashuria është e verbër",
+   "en": "Blind",
+   "year": 2016,
+   "imdb": "6.1/10"
+  },
+  {
+   "al": "Grindaveci i Bruklinit",
+   "en": "The Angriest Man in Brooklyn",
+   "year": 2014,
+   "imdb": "5.6/10"
+  },
+  {
+   "al": "Zemra kashmiri",
+   "en": "Partition",
+   "year": 2007,
+   "imdb": "6.3/10"
+  },
+  {
+   "al": "Lanski",
+   "en": "Lansky",
+   "year": 2021,
+   "imdb": "6.0/10"
+  },
+  {
+   "al": "S0E1 - Jozefi",
+   "en": "S0E1 - Joseph in Egypt 01",
+   "year": 1995,
+   "imdb": ""
+  },
+  {
+   "al": "S0E2 - Jozefi",
+   "en": "S0E2 - Joseph in Egypt 02",
+   "year": 1995,
+   "imdb": ""
+  },
+  {
+   "al": "Rilindja e kampionit",
+   "en": "The Dark Horse",
+   "year": 2014,
+   "imdb": "6.3/10"
+  },
+  {
+   "al": "Familja Xhonses",
+   "en": "The Joneses",
+   "year": 2009,
+   "imdb": "6.2/10"
+  },
+  {
+   "al": "I përjashtuari i ishullit",
+   "en": "Islander",
+   "year": 2006,
+   "imdb": "5.7/10"
+  },
+  {
+   "al": "Një romancë e vërtetë",
+   "en": "Really Love",
+   "year": 2020,
+   "imdb": "6.2/10"
+  },
+  {
+   "al": "Rrota e fatit",
+   "en": "Wonder Wheel",
+   "year": 2017,
+   "imdb": "6.4/10"
   }
  ]
 }
